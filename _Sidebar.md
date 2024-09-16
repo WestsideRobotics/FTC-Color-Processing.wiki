@@ -1,10 +1,10 @@
 
-### Overview
-* [A](page 1)
-* [B](page 2)
-* [C](page 3)
-* [D](page 4)
-* [E](page 5)
-* [F](page 6)
+### FTC Color Processing
+* [Introduction](page1)
+* [Color Sensor](page2)
+* [Color Locator - Discover](page3)
+* [Color Locator - Explore](page4)
+* [Color Locator - Challenge](page5)
+* [Color Spaces](page6)
 
 
