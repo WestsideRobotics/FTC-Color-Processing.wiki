@@ -14,7 +14,7 @@ v01 9/17/24 activate internal links, some now with colon from hyphen which was a
 
 ## Overview
 
-This **Explore** page shows how to modify the default settings of the **ColorLocator** Sample OpMode.  It assumes you have already followed this tutorial's previous [**Discover**](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Discover)) page, to open and test this OpMode.
+This **Explore** page shows how to modify the default settings of the **ColorLocator** Sample OpMode.  It assumes you have already followed this tutorial's previous [**Discover**](Color-Locator-(Discover)) page, to open and test this OpMode.
 
 ColorLocator has only two required **inputs**:
 - target color range
@@ -100,7 +100,7 @@ The Blocks and Java Sample OpModes give this description:
 > This can be the entire frame, or a sub-region defined using standard image coordinates or a normalized +/- 1.0 coordinate system.
 > Use one form of the ImageRegion class to define the ROI.
 
-Caution: changing the ROI size and/or changing the camera resolution may require an adjustment to filtering by Area.  Post-filtering is covered here at this tutorial's **Explore** page, and pre-filtering is covered at the following [Challenge](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Challenge)) page.
+Caution: changing the ROI size and/or changing the camera resolution may require an adjustment to filtering by Area.  Post-filtering is covered here at this tutorial's **Explore** page, and pre-filtering is covered at the following [Challenge](Color-Locator-(Challenge)) page.
 
 Select and read the Blocks **or** Java section below:
 
@@ -219,7 +219,7 @@ The Sample OpMode uses a default camera resolution of 320 x 240 pixels, supporte
 - computing performance, and
 - image detail, possibly needed beyond ColorLocator.
 
-Caution: changing the camera resolution and/or changing the ROI size may require an adjustment to filtering by Area.  Post-filtering is covered here at this tutorial's **Explore** page, and pre-filtering is covered at the following [Challenge](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Challenge)) page.
+Caution: changing the camera resolution and/or changing the ROI size may require an adjustment to filtering by Area.  Post-filtering is covered here at this tutorial's **Explore** page, and pre-filtering is covered at the following [Challenge](Color-Locator-(Challenge)) page.
 
 The Blocks and Java Sample OpModes give this description:
 > Set the desired video resolution.
@@ -345,7 +345,7 @@ Technical information on Blur, Erosion and Dilation can be found [here](https://
 Here's a conceptual note from co-developer [@Windwoes](https://github.com/Windwoes):
 > The command `getBlobs()` does not initiate or perform the processing (Blob formation). The processing is **happening continuously**; `getBlobs()` just obtains a reference to the latest results.
 
-Next, this tutorial's [Challenge](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Challenge)) page shows how to **access more OpenCV features** not covered in the Sample OpMode.
+Next, this tutorial's [Challenge](Color-Locator-(Challenge)) page shows how to **access more OpenCV features** not covered in the Sample OpMode.
 
 ============
 

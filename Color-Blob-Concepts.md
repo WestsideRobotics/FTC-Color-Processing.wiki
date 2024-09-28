@@ -84,7 +84,7 @@ Your programming tasks will include:
 - evaluate its data, and
 - take robot action accordingly.
 
-Now try the Sample OpMode for the [Color Locator](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Discover)) processor.
+Now try the Sample OpMode for the [Color Locator](Color-Locator-(Discover)) processor.
 
 ============
 

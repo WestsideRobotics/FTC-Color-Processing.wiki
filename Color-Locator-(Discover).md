@@ -22,7 +22,7 @@ The "target color" is actually a **range** of numerical color values, for a bett
 
 OpenCV will form **"Blobs"** of that color.  As described in the Concepts page here, a Blob is a contiguous cluster of similar-colored pixels.
 
-Blobs often have an complex, irregular shape or **contour**, so they are represented here by a best-fit rectangle called **"boxFit"**.
+Blobs often have a complex, irregular shape or **contour**, so they are represented here by a best-fit rectangle called **"boxFit"**.
 
 <p align="center">[[/images/locator-discover/20-blob-zoom.png]]<p>
 
@@ -186,9 +186,9 @@ Could this help in Autonomous **and** TeleOp?
 
 ## More Documentation
 
-This tutorial's next page called [Explore](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Explore)) covers **editing the OpMode's existing default settings**.
+This tutorial's next page called [Explore](Color-Locator-(Explore)) covers **editing the OpMode's existing default settings**.
 
-After that, the following page called [Challenge](https://github.com/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator (Challenge)) shows how to **access more OpenCV features** not covered in the Sample OpMode.
+After that, the following page called [Challenge](Color-Locator-(Challenge)) shows how to **access more OpenCV features** not covered in the Sample OpMode.
 
 ============
 

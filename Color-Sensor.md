@@ -243,7 +243,7 @@ How to exit the vision loop?  It could be based on time, or finding a particular
 
 Some teams may prefer to read and evaluate the **actual RGB color values**, rather than rely on a generic Swatch result.
 
-RGB is a **Color Space** that uses three numerical components of Red, Green and Blue.  Values range from 0 to 255.  For more info, see this tutorial's [Color Spaces](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Spaces) page.
+RGB is a **Color Space** that uses three numerical components of Red, Green and Blue.  Values range from 0 to 255.  For more info, see this tutorial's [Color Spaces](Color-Spaces) page.
 
 Extracting the RGB components can be seen in the Telemetry portion of the Sample OpMode.  Click the Blocks or Java tab:
 
@@ -279,7 +279,7 @@ Now your code can process those RGB variables as desired.
 
 Soon you can move ahead to try the **Color Locator** processor.
 
-But first, learn a few basic concepts at this tutorial's [Color Blob Concepts](https://github.com/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Blob-Concepts) page.
+But first, learn a few basic concepts at this tutorial's [Color Blob Concepts](Color-Blob-Concepts) page.
 
 ============
 

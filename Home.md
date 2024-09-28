@@ -28,11 +28,11 @@ Introduced with INTO THE DEEP, these new features will help FTC teams **identify
 Here's the outline of this tutorial's 7 pages:
 - **Introduction**
 - [Color Sensor](Color-Sensor)
-- [Color Blob Concepts](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Blob-Concepts)
-- [Color Locator (Discover)](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Discover))
-- [Color Locator (Explore)](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Explore))
-- [Color Locator (Challenge)](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Challenge))
-- [Color Spaces](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Spaces)
+- [Color Blob Concepts](Color-Blob-Concepts)
+- [Color Locator (Discover)](Color-Locator-(Discover))
+- [Color Locator (Explore)](Color-Locator-(Explore))
+- [Color Locator (Challenge)](Color-Locator-(Challenge))
+- [Color Spaces](Color-Spaces)
 
 
 Much credit to developer and Sample OpMode author [**@gearsincorg**](https://github.com/gearsincorg), EasyOpenCV developer [**@Windwoes**](https://github.com/Windwoes), FTC Blocks developer [**@lizlooney**](https://github.com/lizlooney), and the open-source team at [**OpenCV**](https://opencv.org/).
@@ -58,7 +58,7 @@ The new software includes these processors:
 
 - **Color Locator** - gives detailed info on clusters of a specified color, in a specified zone
 
-This tutorial has a [Color Sensor](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Sensor) page, showing how to use the Sample OpMode called `ConceptVisionColorSensor`.
+This tutorial has a [Color Sensor](Color-Sensor) page, showing how to use the Sample OpMode called `ConceptVisionColorSensor`.
 
 For the **Color Locator** processor, the color "clusters" are called **Blobs**.  As listed above, this tutorial offers one page on Color Blob Concepts, and three pages covering the Sample OpMode called `ConceptVisionColorLocator`.
 
@@ -68,7 +68,7 @@ The Sample OpModes are available in **FTC Blocks**, and in **Java** for use in O
 
 Time to get started!
 
-Following this tutorial in order, first try the Sample OpMode for [Color Sensor](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Sensor).
+Following this tutorial in order, first try the Sample OpMode for [Color Sensor](Color-Sensor).
 
 Then read about **Color Blob Concepts**, and try the **Color Locator** Sample OpMode.
 

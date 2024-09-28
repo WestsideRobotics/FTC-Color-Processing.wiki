@@ -16,8 +16,8 @@ v01 9-17-24 activate internal links, some now with title colon instead of hyphen
 ## Overview
 
 This **Challenge** page introduces Color Locator settings that were **not mentioned in the Sample OpMode**.  It assumes you have already followed this tutorial's previous pages:
-- [Discover](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Discover)) page, to open and test the Sample OpMode
-- [Explore](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Explore)) page, to edit settings mentioned in the Sample OpMode
+- [Discover](Color-Locator-(Discover)) page, to open and test the Sample OpMode
+- [Explore](Color-Locator-(Explore)) page, to edit settings mentioned in the Sample OpMode
 
 Here are the additional ColorLocator settings covered in this page:
 - pre-filtering, affecting Blob results and previews
@@ -51,7 +51,7 @@ The "Color Blob Locator" Processor must already be created; adding a filter is *
 
 In general, a pre-filter setting remains in place and cannot be edited.  To "change" a pre-filter, it must be **removed** from the Processor, then **added** again.
 
-Recall from this tutorial's [Explore](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Explore)) page that filtering can be done by Contour Area, Blob Density and boxFit Aspect Ratio.
+Recall from this tutorial's [Explore](Color-Locator-(Explore)) page that filtering can be done by Contour Area, Blob Density and boxFit Aspect Ratio.
 
 Multiple pre-filters can operate at the same time.  A single common filter name **could** be used, if its criteria are defined, then added -- then redefined, and added again, etc.
 
@@ -125,7 +125,7 @@ The "Color Blob Locator" Processor must already be created; adding a sort is **n
 
 In general, a pre-sort setting remains in place and cannot be removed or edited.  To "change" a sort, simply define and apply another one, with the same or a unique name.  The later `setSort()` will be in effect.
 
-Reminder from this tutorial's [Explore](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Explore)) page: by default, the Sample OpMode sorts by **Contour Area** in descending order (largest is first).  This is an internally programmed sort, not appearing in the Sample OpMode.  This default is overridden or replaced by any pre-sort or post-sort specified in the OpMode.
+Reminder from this tutorial's [Explore](Color-Locator-(Explore)) page: by default, the Sample OpMode sorts by **Contour Area** in descending order (largest is first).  This is an internally programmed sort, not appearing in the Sample OpMode.  This default is overridden or replaced by any pre-sort or post-sort specified in the OpMode.
 
 Select and read the Blocks **or** Java section below:
 
@@ -410,9 +410,9 @@ Searching for multiple colors is possible by building **multiple processors** an
 
 <p align="center">[[/images/locator-challenge/80-two-process.png]]<p>
 
-This ends the tutorial's 3 pages on ColorLocator: [Discover](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Discover)), [Explore](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Explore)) and **Challenge**.
+This ends the tutorial's 3 pages on ColorLocator: [Discover](Color-Locator-(Discover)), [Explore](Color-Locator-(Explore)) and **Challenge**.
 
-The final page of this tutorial provides optional info on [Color Spaces](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Spaces).
+The final page of this tutorial provides optional info on [Color Spaces](Color-Spaces).
 
 Best of luck as you apply these tools to your Autonomous and TeleOp OpModes!
 
