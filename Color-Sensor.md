@@ -6,6 +6,8 @@ v01 9-8-2024 started first draft
 v02 9-15-2024
 ftcdocs-private v01 9-17-24 activate internal links, some now with title colon instead of hyphen, which was a special encoded character
 
+9-28-24 post original content at WestsideRobotics repo
+
 -->
 
 ## Overview

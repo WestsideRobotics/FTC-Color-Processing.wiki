@@ -7,6 +7,8 @@ v01 9-8-2024 started first draft
 ftcdocs-private
 v01 9-17-24 minor edits
 
+9-28-24 post original content at WestsideRobotics repo
+
 -->
 
 ## Overview

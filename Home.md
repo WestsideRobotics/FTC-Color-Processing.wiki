@@ -16,6 +16,7 @@ to be distinct from the plain hyphen used to designate a space.
 9-17-24 change 3 links to parentheses from colon, prevents git sync to Windows
 9-17-24 move Color Blob Concepts to its own page, after Color Sensor
 
+9-28-24 post original content at WestsideRobotics repo
 -->
 
 ## Overview
@@ -26,7 +27,7 @@ Introduced with INTO THE DEEP, these new features will help FTC teams **identify
 
 Here's the outline of this tutorial's 7 pages:
 - **Introduction**
-- [Color Sensor](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Sensor)
+- [Color Sensor](Color-Sensor)
 - [Color Blob Concepts](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Blob-Concepts)
 - [Color Locator (Discover)](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Discover))
 - [Color Locator (Explore)](/FIRST-Tech-Challenge/ftcdocs-private/wiki/Color-Locator-(Explore))

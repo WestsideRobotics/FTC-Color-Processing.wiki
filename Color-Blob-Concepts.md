@@ -6,6 +6,8 @@ This text does not appear at the published wiki.
 ftcdocs-private
 v01 9-17-24 move content from Intro page to its own page here
 
+9-28-24 post original content at WestsideRobotics repo
+
 -->
 
 ## Color Blobs

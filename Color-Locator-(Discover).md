@@ -8,6 +8,8 @@ ftcdocs-private
 v01 9-17-24 activate internal links, change title's hyphen to colon
 9-17-24 change to parentheses from colon, prevents git sync to Windows
 
+9-28-24 post original content at WestsideRobotics repo
+
 -->
 
 ## Overview
