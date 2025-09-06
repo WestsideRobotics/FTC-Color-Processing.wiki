@@ -6,4 +6,5 @@
 * [Color Locator (Discover)](Color-Locator-(Discover))
 * [Color Locator (Explore)](Color-Locator-(Explore))
 * [Color Locator (Challenge)](Color-Locator-(Challenge))
+* [Color Locator (Round Blobs)](Color-Locator-(Round-Blobs))
 * [Color Spaces](Color-Spaces)
