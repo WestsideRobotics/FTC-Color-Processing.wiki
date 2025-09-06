@@ -7,6 +7,7 @@ v01 9-14-2024 started first draft
 ftcdocs-private
 v01 9/17/24 activate internal links, some now with colon from hyphen which was a special encoded character
 9-17-24 change to parentheses from colon, prevents git sync to Windows
+v02 9-6-2025 accommodate added page on round blobs, and other SDK updates
 
 9-28-24 post original content at WestsideRobotics repo
 
@@ -42,9 +43,9 @@ The FTC VisionPortal was introduced in 2023.  More information is available [**h
 
 The "target color" is actually a **range** of numerical color values, for a better chance of finding the desired color.
 
-Each **Swatch** name (BLUE, RED, YELLOW, GREEN) has been pre-programmed with a range of color values to detect most shades of that color, in most lighting conditions.
+Each **Swatch** name (BLUE, RED, YELLOW, GREEN, ARTIFACT_PURPLE, ARTIFACT_GREEN) has been pre-programmed with a range of color values to detect most shades of that color, in most lighting conditions.
 
-The values for Red, Blue and Yellow were tuned for the plastic game pieces (called Samples) from INTO THE DEEP.
+The values for Red, Blue and Yellow were tuned for the plastic game pieces (called Samples) from INTO THE DEEP.  The values for Artifact_Purple and Artifact_Green were tuned for the plastic game pieces from DECODE.
 
 Select and read the Blocks **or** Java section below:
 
@@ -346,6 +347,8 @@ Here's a conceptual note from co-developer [@Windwoes](https://github.com/Windwo
 > The command `getBlobs()` does not initiate or perform the processing (Blob formation). The processing is **happening continuously**; `getBlobs()` just obtains a reference to the latest results.
 
 Next, this tutorial's [Challenge](Color-Locator-(Challenge)) page shows how to **access more OpenCV features** not covered in the Sample OpMode.
+
+Then a page called [Color Locator (Round Blobs)](Color-Locator-(Round-Blobs)) covers detection of round objects.
 
 ============
 
