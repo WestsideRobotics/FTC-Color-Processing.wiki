@@ -8,6 +8,8 @@ v01 9-15-2024 started first draft
 ftcdocs-private
 v01 9-17-24 activate internal links, some now with title colon instead of hyphen, which was a special encoded character
 9-17-24 change to parentheses from colon, prevents git sync to Windows
+v02 9-6-2025 accommodate added page on round blobs, and other SDK updates
+
 
 9-28-24 post original content at WestsideRobotics repo
 
@@ -410,11 +412,7 @@ Searching for multiple colors is possible by building **multiple processors** an
 
 <p align="center">[[/images/locator-challenge/80-two-process.png]]<p>
 
-This ends the tutorial's 3 pages on ColorLocator: [Discover](Color-Locator-(Discover)), [Explore](Color-Locator-(Explore)) and **Challenge**.
-
-The final page of this tutorial provides optional info on [Color Spaces](Color-Spaces).
-
-Best of luck as you apply these tools to your Autonomous and TeleOp OpModes!
+The next ColorLocator page called [Color Locator (Round Blobs)](Color-Locator-(Round-Blobs)) covers detection of round objects.
 
 ============
 
