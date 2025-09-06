@@ -7,6 +7,8 @@ v01 9-14-2024 started first draft
 ftcdocs-private
 v01 9-17-24 activate internal links, change title's hyphen to colon
 9-17-24 change to parentheses from colon, prevents git sync to Windows
+v02 9-6-2025 accommodate added page on round blobs, and other SDK updates
+
 
 9-28-24 post original content at WestsideRobotics repo
 
@@ -14,7 +16,7 @@ v01 9-17-24 activate internal links, change title's hyphen to colon
 
 ## Overview
 
-Another way to use FTC's new OpenCV vision tools is to operate a "Color Locator".  Namely, it can **find a target color that you specify**.
+Another way to use FTC's OpenCV vision tools is to operate a "Color Locator".  Namely, it can **find a target color that you specify**.
 
 As with the Color Sensor tool, you can specify a **Region of Interest** (ROI).  Only that zone of the camera's view will be searched for the target color.
 
@@ -52,43 +54,47 @@ To learn about opening the Sample OpMode, select and read the Blocks **or** Java
 
 <i>tab named **FTC Blocks**</i>
 
-On a laptop or desktop computer connected via Wi-Fi to the Robot Controller, open the Chrome browser.  Go to the REV Control Hub's address http://192.168.43.1:8080 (or http://192.168.49.1:8080 for Android RC phone) and click the Blocks tab.
+1. On a laptop or desktop computer connected via Wi-Fi to the Robot Controller, open the Chrome browser.  Go to the REV Control Hub's address http://192.168.43.1:8080 (or http://192.168.49.1:8080 for Android RC phone) and click the Blocks tab.
 
-Click `Create New OpMode`, enter a new name such as "ColorLocator_Monica_v01", and select the Sample OpMode `ConceptVisionColorLocator`.
+2. Click `Create New OpMode`, enter a new name such as "ColorLocator_Monica_v01", and select the Sample OpMode `ConceptVisionColorLocator_Rectangle`.
 
-At the top of the Blocks screen, you can change the type from "TeleOp" to "Autonomous", since this Sample OpMode does not use gamepads.
+3. Near the beginning of the OpMode code, change ARTIFACT_PURPLE to BLUE.
 
-If using the built-in camera of an RC phone, drag out the relevant Block from the left-side `VisionPortal.Builder` toolbox.
+4. At the top of the Blocks screen, you can change the type from "TeleOp" to "Autonomous", since this Sample OpMode does not use gamepads.
 
-Save the OpMode, time to try it!
+5. If using the built-in camera of an RC phone, drag out the relevant Block from the left-side `VisionPortal.Builder` toolbox.
+
+6. Save the OpMode, time to try it!
 
 ========
 
 <i>tab named **OnBot Java or Android Studio**</i>
 
-Open your choice of OnBot Java or Android Studio.
+1. Open your choice of OnBot Java or Android Studio.
 
-In the `teamcode` folder, add/create a new OpMode with a name such as "ColorLocator_Javier_v01.java", and select the Sample OpMode `ConceptVisionColorLocator.java`.
+2. In the `teamcode` folder, add/create a new OpMode with a name such as "ColorLocator_Javier_v01.java", and select the Sample OpMode `ConceptVisionColorLocator_Rectangle.java`.
 
-At about Line 63, you can change `@TeleOp` to `@Autonomous`, since this Sample OpMode does not use gamepads.
+3. At about Line 63, you can change `@TeleOp` to `@Autonomous`, since this Sample OpMode does not use gamepads.
 
-If using the built-in camera of an RC phone, follow the OpMode comments to specify that camera.
+4. If using the built-in camera of an RC phone, follow the OpMode comments to specify that camera.
 
-Click "Build", time to try it!
+5. Click "Build", time to try it!
 
 =========
 
-On the Driver Station, select the Autonomous OpMode that you just saved or built.
+## Running the Sample OpMode
 
-Turn off the automatic 30-second match timer (green slider).  Aim the camera at a **blue object**.
+1. On the Driver Station, select the Autonomous OpMode that you just saved or built.
 
-Touch INIT only.  The OpMode should give Telemetry showing the results of one or more Blobs:
+2. Turn off the automatic 30-second match timer (green slider).  Aim the camera at a **blue object**.
+
+3. Touch INIT only.  The OpMode should give Telemetry showing the results of one or more Blobs:
 
 <p align="center">[[/images/locator-discover/23-basic-telemetry.png]]<p>
 
 In this example, the Region of Interest (ROI) contains only one Blob of the default target color BLUE.
 
-Move the camera around, especially at BLUE objects, and watch the Telemetry area on the Driver Station screen.  It may sometimes show more lines of Blob data, and sometimes show no Blob data at all.
+Move the camera around, aiming especially at BLUE objects, and watch the Telemetry area on the Driver Station screen.  It may sometimes show more lines of Blob data, and sometimes show no Blob data at all.
 
 It's working!  Your camera is working as a **color locator**.  Think about how to use this in the FTC Robot Game.
 
@@ -128,19 +134,21 @@ Let's look closer at the DS telemetry:
 
 In this example, the Region of Interest (ROI) contains only one Blob of the default target color BLUE.  You could probably move your camera to achieve the same result - with the help of previews.
 
-The **first column** shows the **Area**, in pixels, of the Blob (contour, not boxFit).  By default, the Sample OpMode uses a **filter** to show Blobs between 50 and 20,000 pixels.  Also by default, the Sample uses a **sort** tool to display multiple Blobs in descending order of Area (largest is first).
+The **second column** shows the **Area**, in pixels, of the Blob (contour, not boxFit).  By default, the Sample OpMode uses a **filter** to show Blobs between 50 and 20,000 pixels.  Also by default, the Sample uses a **sort** tool to display multiple Blobs in descending order of Area (largest is first).
 
-The **second column** shows the **Density** of the Blob contour.  From the Sample comments:
+The **third column** shows the **Density** of the Blob contour.  From the Sample comments:
 
 >  A blob's density is an indication of how "full" the contour is.  If you put a rubber band around the contour you would get the "Convex Hull" of the contour.  The density is the ratio of Contour-area to Convex Hull-area.
 
-The **third column** shows the **Aspect Ratio of the boxFit**, the best-fit rectangle around the contour:
+The **fourth column** shows the **Aspect Ratio of the boxFit**, the best-fit rectangle around the contour:
 
 >  A blob's Aspect Ratio is the ratio of boxFit long side to short side.  A perfect Square has an Aspect Ratio of 1.  All others are > 1.
 
 <i>The boxFit is not required to stay inside the ROI.  Also the boxFit may be **tilted** at some angle, namely not horizontal.  This will be discussed more in a later page.</i>
 
-The **fourth column** shows the (X, Y) position of the **Center** of the boxFit rectangle.  With the origin at the full image's top left corner, X increases to the right and Y increases downward.
+The **first column** shows the (X, Y) position of the **Center** of the boxFit rectangle.  With the origin at the full image's top left corner, X increases to the right and Y increases downward.
+
+The fifth and sixth columns are described in a later page called [Color Locator (Round Blobs)](Color-Locator-(Round-Blobs)).
 
 ## Blob Formation
 
@@ -189,6 +197,8 @@ Could this help in Autonomous **and** TeleOp?
 This tutorial's next page called [Explore](Color-Locator-(Explore)) covers **editing the OpMode's existing default settings**.
 
 After that, the following page called [Challenge](Color-Locator-(Challenge)) shows how to **access more OpenCV features** not covered in the Sample OpMode.
+
+Then a page called [Color Locator (Round Blobs)](Color-Locator-(Round-Blobs)) covers detection of round objects.
 
 ============
 
