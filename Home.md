@@ -25,7 +25,7 @@ to be distinct from the plain hyphen used to designate a space.
 
 FTC software includes some **Color Processing** features from OpenCV, a popular and powerful open-source library for vision processing.
 
-Introduced with INTO THE DEEP, these new features will help FTC teams **identify colors** and **process color blobs**, useful in any game requiring color and shape recognition.
+Introduced with INTO THE DEEP and updated for DECODE, these features will help FTC teams **identify colors** and **process color blobs**, useful in any game requiring color and shape recognition.
 
 Here's the outline of this tutorial's 8 pages:
 - **Introduction**
